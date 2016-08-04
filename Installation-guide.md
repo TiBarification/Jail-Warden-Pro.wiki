@@ -1,8 +1,8 @@
 ### How to install Jail Warden Pro
 1. Download [Jail Warden Pro release package](https://github.com/TiBarification/Jail-Warden-Pro/releases)
   * It contains 2 types of release version:
-    * Beta - last features, but unstable
-    * Release - stable version
+    * `Pre-Release` - last features, but unstable
+    * `Release` - stable version
   * Package contains all modules and core
 2. Extract package somewhere
   * Not on the game server yet
