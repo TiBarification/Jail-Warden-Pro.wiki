@@ -56,7 +56,7 @@ You can remove one of them if you need this.
 
 ### For developers
 Natives that associated with this module
-```cpp
+```sourcepawn
 /**
  *	Function to check if player has freeday
  *	-

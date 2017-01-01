@@ -1,5 +1,5 @@
 ## Description
->Turn on/off friendly fire
+>Toggle friendly fire
 
 ## Configuration
 >This module has no configuration
