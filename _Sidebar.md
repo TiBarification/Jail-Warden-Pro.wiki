@@ -33,6 +33,13 @@
 * [Skin](../wiki/Module-Skin) *Model on players*
 * [Slay](../wiki/Module-Slay)
 * [Speed](../wiki/Module-Speed)
+* [Stop LR](../wiki/Module-Stoplr)
+* [Strip Knife](../wiki/Module-Strip-Knife)
+* [TP to Jail](../wiki/Module-To-Jail)
+* [Transfer Warden](../wiki/Module-Transfer-Warden)
+* [Warden Color](../wiki/Module-Warden-Color)
+* [Warden Health](../wiki/Module-Warden-Health)
+* [Timer](../wiki/Module-Timer)
 
 
 ## [Translations] (../wiki/How-To-Translate)
