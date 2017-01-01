@@ -19,6 +19,6 @@ You can remove one of them if you need this.
 ```
 
 ### Files that corresponding to this module
-- `Jail-Warden-Pro/addons/sourcemod/scripting/jwp_dooraimcontrol.sp` — source file
-- `Jail-Warden-Pro/addons/sourcemod/plugins/jwp_dooraimcontrol.smx` — binary file
-- `Jail-Warden-Pro/addons/sourcemod/translations/jwp_modules.phrases.txt` — translations file
+- `addons/sourcemod/scripting/jwp_dooraimcontrol.sp` — source file
+- `addons/sourcemod/plugins/jwp_dooraimcontrol.smx` — binary file
+- `addons/sourcemod/translations/jwp_modules.phrases.txt` — translations file

@@ -14,6 +14,6 @@ Add this section in `warden_menu.txt`. Field `flag` supports admin flags.
 ```
 
 ### Files that corresponding to this module
-- `Jail-Warden-Pro/addons/sourcemod/scripting/jwp_coloring.sp` — source file
-- `Jail-Warden-Pro/addons/sourcemod/plugins/jwp_coloring.smx` — binary file
-- `Jail-Warden-Pro/addons/sourcemod/translations/jwp_modules.phrases.txt` — translations file
+- `addons/sourcemod/scripting/jwp_coloring.sp` — source file
+- `addons/sourcemod/plugins/jwp_coloring.smx` — binary file
+- `addons/sourcemod/translations/jwp_modules.phrases.txt` — translations file

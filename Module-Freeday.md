@@ -3,7 +3,7 @@
 
 ## Configuration
 Config file is located by this path:
-[`Jail-Warden-Pro/cfg/jwp/freeday.cfg`](https://github.com/TiBarification/Jail-Warden-Pro/blob/master/cfg/jwp/freeday.cfg)
+[`cfg/jwp/freeday.cfg`](../blob/master/cfg/jwp/freeday.cfg)
 ```
 // Alpha value of freeday in RGBA
 // -
@@ -49,10 +49,10 @@ You can remove one of them if you need this.
 ```
 
 ### Files that corresponding to this module
-- `Jail-Warden-Pro/cfg/jwp/freeday.cfg` — config file
-- `Jail-Warden-Pro/addons/sourcemod/scripting/jwp_freeday.sp` — source file
-- `Jail-Warden-Pro/addons/sourcemod/plugins/jwp_freeday.smx` — binary file
-- `Jail-Warden-Pro/addons/sourcemod/translations/jwp_modules.phrases.txt` — translations file
+- `cfg/jwp/freeday.cfg` — config file
+- `addons/sourcemod/scripting/jwp_freeday.sp` — source file
+- `addons/sourcemod/plugins/jwp_freeday.smx` — binary file
+- `addons/sourcemod/translations/jwp_modules.phrases.txt` — translations file
 
 ### For developers
 Natives that associated with this module

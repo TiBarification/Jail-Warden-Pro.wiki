@@ -1,6 +1,13 @@
 # List of available modules for [JWP] Core
-* [Admin Control](https://github.com/TiBarification/Jail-Warden-Pro/wiki/Module-Admin-Control)
-* [Be Quiet](https://github.com/TiBarification/Jail-Warden-Pro/wiki/Module-Be-Quiet)
-* [Coloring](https://github.com/TiBarification/Jail-Warden-Pro/wiki/Module-Coloring) *Divide by colors*
-* [Door Control](https://github.com/TiBarification/Jail-Warden-Pro/wiki/Module-Door-Control) *Open/close all doors on map*
-* [Door Aim Control](https://github.com/TiBarification/Jail-Warden-Pro/wiki/Module-Door-Aim-Control) *Open doors by aim*
+* [Admin Control](../wiki/Module-Admin-Control)
+* [Be Quiet](../wiki/Module-Be-Quiet)
+* [Coloring](../wiki/Module-Coloring) *Divide by colors*
+* [Door Control](../wiki/Module-Door-Control) *Open/close all doors on map*
+* [Door Aim Control](../wiki/Module-Door-Aim-Control) *Open doors by aim*
+* [Freeday No Bunt(rebel)](../wiki/Module-Freeday-No-Bunt) *Freeday player can't be a rebel or make damage*
+* [Friendly Fire](../wiki/Module-Friendly-Fire) *Toggle friendly fire*
+* [Freeday](../wiki/Module-Freeday) *Give/take freeday from/to player*
+* [Guns](../wiki/Module-Guns) *Use guns from menu*
+* [Handcuffs](../wiki/Module-Handcuffs) *Arrest terrorist*
+* [Healthkit](../wiki/Module-Healthkit) *Spawn healthkit*
+* [Icon](../wiki/Module-Icon) *Icon over the warden head*
