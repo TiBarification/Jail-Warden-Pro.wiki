@@ -27,8 +27,8 @@ jwp_random_ct_skins "0"
 ```
 
 File with models on T/CT teams, you can add your own
-[`cfg/jwp/skin/t_models.txt"`](../blob/master/cfg/jwp/skin/t_models.txt")
-[`cfg/jwp/skin/ct_models.txt"`](../blob/master/cfg/jwp/skin/ct_models.txt")
+[`cfg/jwp/skin/t_models.txt`](../blob/master/cfg/jwp/skin/t_models.txt)
+[`cfg/jwp/skin/ct_models.txt`](../blob/master/cfg/jwp/skin/ct_models.txt)
 
 ## How to add to menu
 >This module has no menu interface
